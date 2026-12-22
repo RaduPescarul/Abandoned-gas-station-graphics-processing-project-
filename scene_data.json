@@ -1,0 +1,2238 @@
+{
+  "units": "metres",
+  "coordinate_system": "OpenGL Y-up, -Z forward",
+  "stats": {
+    "objects": 161,
+    "tris": 26746
+  },
+  "lights": [
+    {
+      "name": "Light_Point_WallLamp_Entrance",
+      "type": "point",
+      "position": [
+        -5.0,
+        2.9,
+        -2.6
+      ],
+      "color": [
+        1.0,
+        0.75,
+        0.4
+      ],
+      "intensity": 0.8,
+      "attenuation_const_lin_quad": [
+        1,
+        0.22,
+        0.2
+      ],
+      "note": "flickering wall lamp above the door"
+    },
+    {
+      "name": "Light_Point_Interior_01",
+      "type": "point",
+      "position": [
+        -8.5,
+        3.3,
+        -5.0
+      ],
+      "color": [
+        0.75,
+        0.9,
+        1.0
+      ],
+      "intensity": 0.5,
+      "attenuation_const_lin_quad": [
+        1,
+        0.35,
+        0.44
+      ],
+      "note": "dying fluorescent tube (flicker it)"
+    },
+    {
+      "name": "Light_Point_Interior_02",
+      "type": "point",
+      "position": [
+        -6.6,
+        3.3,
+        -7.5
+      ],
+      "color": [
+        0.75,
+        0.9,
+        1.0
+      ],
+      "intensity": 0.5,
+      "attenuation_const_lin_quad": [
+        1,
+        0.35,
+        0.44
+      ],
+      "note": "dying fluorescent tube (flicker it)"
+    },
+    {
+      "name": "Light_Point_Interior_03",
+      "type": "point",
+      "position": [
+        -5.0,
+        3.3,
+        -5.4
+      ],
+      "color": [
+        0.75,
+        0.9,
+        1.0
+      ],
+      "intensity": 0.5,
+      "attenuation_const_lin_quad": [
+        1,
+        0.35,
+        0.44
+      ],
+      "note": "dying fluorescent tube (flicker it)"
+    },
+    {
+      "name": "Light_Point_Neon_Closed",
+      "type": "point",
+      "position": [
+        -8.1,
+        2.3,
+        -3.1
+      ],
+      "color": [
+        0.3,
+        0.9,
+        1.0
+      ],
+      "intensity": 0.45,
+      "attenuation_const_lin_quad": [
+        1,
+        0.5,
+        0.5
+      ],
+      "note": "cyan CLOSED neon in the window"
+    },
+    {
+      "name": "Light_Point_Canopy_01",
+      "type": "point",
+      "position": [
+        3.4,
+        4.5,
+        0.5
+      ],
+      "color": [
+        0.78,
+        0.9,
+        1.0
+      ],
+      "intensity": 1.0,
+      "attenuation_const_lin_quad": [
+        1,
+        0.14,
+        0.07
+      ],
+      "note": "under canopy; sodium/fluorescent mix"
+    },
+    {
+      "name": "Light_Point_Canopy_02",
+      "type": "point",
+      "position": [
+        5.8,
+        4.5,
+        0.5
+      ],
+      "color": [
+        0.78,
+        0.9,
+        1.0
+      ],
+      "intensity": 1.0,
+      "attenuation_const_lin_quad": [
+        1,
+        0.14,
+        0.07
+      ],
+      "note": "under canopy; sodium/fluorescent mix"
+    },
+    {
+      "name": "Light_Point_Canopy_03",
+      "type": "point",
+      "position": [
+        8.2,
+        4.5,
+        0.5
+      ],
+      "color": [
+        0.78,
+        0.9,
+        1.0
+      ],
+      "intensity": 1.0,
+      "attenuation_const_lin_quad": [
+        1,
+        0.14,
+        0.07
+      ],
+      "note": "under canopy; sodium/fluorescent mix"
+    },
+    {
+      "name": "Light_Point_Canopy_04",
+      "type": "point",
+      "position": [
+        6.0,
+        4.5,
+        2.6
+      ],
+      "color": [
+        0.78,
+        0.9,
+        1.0
+      ],
+      "intensity": 1.0,
+      "attenuation_const_lin_quad": [
+        1,
+        0.14,
+        0.07
+      ],
+      "note": "under canopy; sodium/fluorescent mix"
+    },
+    {
+      "name": "Light_Point_Neon_Gas",
+      "type": "point",
+      "position": [
+        5.5,
+        6.15,
+        4.9
+      ],
+      "color": [
+        1.0,
+        0.25,
+        0.55
+      ],
+      "intensity": 1.2,
+      "attenuation_const_lin_quad": [
+        1,
+        0.07,
+        0.017
+      ],
+      "note": "pink GAS neon on canopy roof"
+    },
+    {
+      "name": "Light_Point_PumpDisplay_01",
+      "type": "point",
+      "position": [
+        4.0,
+        1.6,
+        0.8
+      ],
+      "color": [
+        0.3,
+        1.0,
+        0.3
+      ],
+      "intensity": 0.15,
+      "attenuation_const_lin_quad": [
+        1,
+        1.2,
+        2.0
+      ],
+      "note": "faint green LCD glow (optional)"
+    },
+    {
+      "name": "Light_Point_PumpDisplay_02",
+      "type": "point",
+      "position": [
+        8.0,
+        1.6,
+        0.8
+      ],
+      "color": [
+        0.3,
+        1.0,
+        0.3
+      ],
+      "intensity": 0.15,
+      "attenuation_const_lin_quad": [
+        1,
+        1.2,
+        2.0
+      ],
+      "note": "faint green LCD glow (optional)"
+    },
+    {
+      "name": "Light_Spot_Car_Headlight_L",
+      "type": "spot",
+      "position": [
+        9.8896,
+        0.72,
+        2.0347
+      ],
+      "color": [
+        1.0,
+        0.95,
+        0.8
+      ],
+      "intensity": 1.5,
+      "attenuation_const_lin_quad": [
+        1,
+        0.09,
+        0.032
+      ],
+      "note": "car faces +X(Blender)=+X(GL); toward the road",
+      "direction": [
+        0.9988,
+        -0.04,
+        -0.05
+      ],
+      "cutoff_inner_deg": 14,
+      "cutoff_outer_deg": 24
+    },
+    {
+      "name": "Light_Spot_Car_Headlight_R",
+      "type": "spot",
+      "position": [
+        9.9446,
+        0.72,
+        3.1334
+      ],
+      "color": [
+        1.0,
+        0.95,
+        0.8
+      ],
+      "intensity": 1.5,
+      "attenuation_const_lin_quad": [
+        1,
+        0.09,
+        0.032
+      ],
+      "note": "car faces +X(Blender)=+X(GL); toward the road",
+      "direction": [
+        0.9988,
+        -0.04,
+        -0.05
+      ],
+      "cutoff_inner_deg": 14,
+      "cutoff_outer_deg": 24
+    },
+    {
+      "name": "Light_Spot_StreetLight_01",
+      "type": "spot",
+      "position": [
+        -13.0,
+        7.63,
+        6.55
+      ],
+      "color": [
+        1.0,
+        0.72,
+        0.38
+      ],
+      "intensity": 1.4,
+      "attenuation_const_lin_quad": [
+        1,
+        0.045,
+        0.0075
+      ],
+      "note": "sodium streetlight pointing down at the road",
+      "direction": [
+        0.0,
+        -1.0,
+        -0.15
+      ],
+      "cutoff_inner_deg": 30,
+      "cutoff_outer_deg": 55
+    },
+    {
+      "name": "Light_Point_StreetLight_01",
+      "type": "point",
+      "position": [
+        -13.0,
+        7.48,
+        6.55
+      ],
+      "color": [
+        1.0,
+        0.72,
+        0.38
+      ],
+      "intensity": 0.8,
+      "attenuation_const_lin_quad": [
+        1,
+        0.09,
+        0.032
+      ],
+      "note": "optional extra point light (halo)"
+    },
+    {
+      "name": "Light_Spot_StreetLight_02",
+      "type": "spot",
+      "position": [
+        0.0,
+        7.63,
+        6.55
+      ],
+      "color": [
+        1.0,
+        0.72,
+        0.38
+      ],
+      "intensity": 1.4,
+      "attenuation_const_lin_quad": [
+        1,
+        0.045,
+        0.0075
+      ],
+      "note": "sodium streetlight pointing down at the road",
+      "direction": [
+        0.0,
+        -1.0,
+        -0.15
+      ],
+      "cutoff_inner_deg": 30,
+      "cutoff_outer_deg": 55
+    },
+    {
+      "name": "Light_Point_StreetLight_02",
+      "type": "point",
+      "position": [
+        0.0,
+        7.48,
+        6.55
+      ],
+      "color": [
+        1.0,
+        0.72,
+        0.38
+      ],
+      "intensity": 0.8,
+      "attenuation_const_lin_quad": [
+        1,
+        0.09,
+        0.032
+      ],
+      "note": "optional extra point light (halo)"
+    },
+    {
+      "name": "Light_Spot_StreetLight_03",
+      "type": "spot",
+      "position": [
+        11.5,
+        7.63,
+        6.55
+      ],
+      "color": [
+        1.0,
+        0.72,
+        0.38
+      ],
+      "intensity": 1.4,
+      "attenuation_const_lin_quad": [
+        1,
+        0.045,
+        0.0075
+      ],
+      "note": "sodium streetlight pointing down at the road",
+      "direction": [
+        0.0,
+        -1.0,
+        -0.15
+      ],
+      "cutoff_inner_deg": 30,
+      "cutoff_outer_deg": 55
+    },
+    {
+      "name": "Light_Point_StreetLight_03",
+      "type": "point",
+      "position": [
+        11.5,
+        7.48,
+        6.55
+      ],
+      "color": [
+        1.0,
+        0.72,
+        0.38
+      ],
+      "intensity": 0.8,
+      "attenuation_const_lin_quad": [
+        1,
+        0.09,
+        0.032
+      ],
+      "note": "optional extra point light (halo)"
+    },
+    {
+      "name": "Light_Dir_Moon",
+      "type": "directional",
+      "position": [
+        0.0,
+        15.0,
+        -0.0
+      ],
+      "color": [
+        0.55,
+        0.65,
+        0.85
+      ],
+      "intensity": 0.25,
+      "attenuation_const_lin_quad": [
+        1.0,
+        0.09,
+        0.032
+      ],
+      "note": "cool night moonlight",
+      "direction": [
+        -0.35,
+        -0.82,
+        -0.45
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "type": "hinge_door",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "range_deg": [
+        0,
+        100
+      ],
+      "note": "hinge on +X edge; opens outward",
+      "name": "GasStation_Door_Front",
+      "pivot": [
+        -4.46,
+        0.15,
+        -3.125
+      ]
+    },
+    {
+      "type": "slide_up",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "range": [
+        0,
+        2.7
+      ],
+      "note": "translate +Y(GL) up to ~2.7 m, or scale Y to roll up",
+      "name": "Garage_Door",
+      "pivot": [
+        -12.0,
+        2.9,
+        -3.07
+      ]
+    },
+    {
+      "type": "rotor",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "rpm": 60,
+      "note": "spin about local Y(GL)",
+      "name": "GasStation_VentFan_Blades",
+      "pivot": [
+        -12.0,
+        4.32,
+        -5.5
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "flicker emission on/off",
+      "name": "Neon_Sign_Closed",
+      "pivot": [
+        -8.1,
+        2.3,
+        -3.53
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_01",
+      "pivot": [
+        2.2,
+        4.686,
+        1.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_02",
+      "pivot": [
+        4.6,
+        4.686,
+        1.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_03",
+      "pivot": [
+        7.0,
+        4.686,
+        1.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_04",
+      "pivot": [
+        9.4,
+        4.686,
+        1.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_05",
+      "pivot": [
+        2.2,
+        4.686,
+        -0.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_06",
+      "pivot": [
+        4.6,
+        4.686,
+        -0.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_07",
+      "pivot": [
+        7.0,
+        4.686,
+        -0.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "optional light flicker",
+      "name": "Canopy_LightFixture_08",
+      "pivot": [
+        9.4,
+        4.686,
+        -0.8
+      ]
+    },
+    {
+      "type": "flicker",
+      "note": "neon flicker / emissive pulse",
+      "name": "Neon_Sign_Gas",
+      "pivot": [
+        5.5,
+        6.15,
+        4.1
+      ]
+    },
+    {
+      "type": "flicker",
+      "name": "Neon_Sign_Gas_Frame",
+      "pivot": [
+        5.5,
+        6.15,
+        4.19
+      ]
+    },
+    {
+      "type": "display",
+      "note": "swap/flash pump_display texture",
+      "name": "FuelPump_01_Display_F",
+      "pivot": [
+        4.0,
+        1.42,
+        0.536
+      ]
+    },
+    {
+      "type": "nozzle",
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "note": "lift out of holster (translate/rotate)",
+      "name": "FuelPump_01_Nozzle_F",
+      "pivot": [
+        4.37,
+        1.3,
+        0.4
+      ]
+    },
+    {
+      "type": "hose",
+      "note": "sway about the pump-side attachment; or skin-animate",
+      "name": "FuelPump_01_Hose_F",
+      "pivot": [
+        4.3,
+        1.45,
+        0.36
+      ]
+    },
+    {
+      "type": "display",
+      "note": "swap/flash pump_display texture",
+      "name": "FuelPump_01_Display_B",
+      "pivot": [
+        4.0,
+        1.42,
+        0.064
+      ]
+    },
+    {
+      "type": "nozzle",
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "note": "lift out of holster (translate/rotate)",
+      "name": "FuelPump_01_Nozzle_B",
+      "pivot": [
+        3.63,
+        1.3,
+        0.2
+      ]
+    },
+    {
+      "type": "hose",
+      "note": "sway about the pump-side attachment; or skin-animate",
+      "name": "FuelPump_01_Hose_B",
+      "pivot": [
+        3.7,
+        1.45,
+        0.24
+      ]
+    },
+    {
+      "type": "display",
+      "note": "swap/flash pump_display texture",
+      "name": "FuelPump_02_Display_F",
+      "pivot": [
+        8.0,
+        1.42,
+        0.536
+      ]
+    },
+    {
+      "type": "nozzle",
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "note": "lift out of holster (translate/rotate)",
+      "name": "FuelPump_02_Nozzle_F",
+      "pivot": [
+        8.37,
+        1.3,
+        0.4
+      ]
+    },
+    {
+      "type": "hose",
+      "note": "sway about the pump-side attachment; or skin-animate",
+      "name": "FuelPump_02_Hose_F",
+      "pivot": [
+        8.3,
+        1.45,
+        0.36
+      ]
+    },
+    {
+      "type": "display",
+      "note": "swap/flash pump_display texture",
+      "name": "FuelPump_02_Display_B",
+      "pivot": [
+        8.0,
+        1.42,
+        0.064
+      ]
+    },
+    {
+      "type": "nozzle",
+      "axis": [
+        1.0,
+        0.0,
+        -0.0
+      ],
+      "note": "lift out of holster (translate/rotate)",
+      "name": "FuelPump_02_Nozzle_B",
+      "pivot": [
+        7.63,
+        1.3,
+        0.2
+      ]
+    },
+    {
+      "type": "hose",
+      "note": "sway about the pump-side attachment; or skin-animate",
+      "name": "FuelPump_02_Hose_B",
+      "pivot": [
+        7.7,
+        1.45,
+        0.24
+      ]
+    },
+    {
+      "type": "whole_car",
+      "note": "translate/rotate whole car via parent transform; wheels spin independently",
+      "name": "Car_Body",
+      "pivot": [
+        7.6,
+        0.12,
+        2.7
+      ]
+    },
+    {
+      "type": "hinge_door",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "range_deg": [
+        0,
+        70
+      ],
+      "note": "hinge at front edge; left door",
+      "name": "Car_Door_Left",
+      "pivot": [
+        8.2941,
+        0.82,
+        1.7641
+      ]
+    },
+    {
+      "type": "hinge_door",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "range_deg": [
+        0,
+        -70
+      ],
+      "note": "hinge at front edge; right door",
+      "name": "Car_Door_Right",
+      "pivot": [
+        8.3841,
+        0.82,
+        3.5619
+      ]
+    },
+    {
+      "type": "light",
+      "note": "headlight lens (emissive when on)",
+      "name": "Car_Headlight_L",
+      "pivot": [
+        9.7897,
+        0.72,
+        2.0397
+      ]
+    },
+    {
+      "type": "light",
+      "name": "Car_Taillight_L",
+      "pivot": [
+        5.3278,
+        0.79,
+        2.213
+      ]
+    },
+    {
+      "type": "fold_mirror",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "range_deg": [
+        0,
+        80
+      ],
+      "name": "Car_Mirror_L",
+      "pivot": [
+        8.3161,
+        1.15,
+        1.8031
+      ]
+    },
+    {
+      "type": "light",
+      "note": "headlight lens (emissive when on)",
+      "name": "Car_Headlight_R",
+      "pivot": [
+        9.8447,
+        0.72,
+        3.1384
+      ]
+    },
+    {
+      "type": "light",
+      "name": "Car_Taillight_R",
+      "pivot": [
+        5.3878,
+        0.79,
+        3.4115
+      ]
+    },
+    {
+      "type": "fold_mirror",
+      "axis": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "range_deg": [
+        0,
+        -80
+      ],
+      "name": "Car_Mirror_R",
+      "pivot": [
+        8.402,
+        1.15,
+        3.5209
+      ]
+    },
+    {
+      "type": "wheel",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "radius": 0.34,
+      "note": "spin about axle; front wheels also steer about vertical axis through the hub",
+      "name": "Car_Wheel_FL",
+      "pivot": [
+        8.9782,
+        0.46,
+        1.83
+      ]
+    },
+    {
+      "type": "wheel",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "radius": 0.34,
+      "note": "spin about axle; front wheels also steer about vertical axis through the hub",
+      "name": "Car_Wheel_FR",
+      "pivot": [
+        9.0582,
+        0.46,
+        3.428
+      ]
+    },
+    {
+      "type": "wheel",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "radius": 0.34,
+      "note": "spin about axle; front wheels also steer about vertical axis through the hub",
+      "name": "Car_Wheel_RL",
+      "pivot": [
+        6.1817,
+        0.46,
+        1.97
+      ]
+    },
+    {
+      "type": "wheel",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "radius": 0.34,
+      "note": "spin about axle; front wheels also steer about vertical axis through the hub",
+      "name": "Car_Wheel_RR",
+      "pivot": [
+        6.2617,
+        0.46,
+        3.568
+      ]
+    },
+    {
+      "type": "flicker",
+      "name": "StreetLight_01_Lens",
+      "pivot": [
+        -13.0,
+        7.705,
+        6.55
+      ]
+    },
+    {
+      "type": "flicker",
+      "name": "StreetLight_02_Lens",
+      "pivot": [
+        0.0,
+        7.705,
+        6.55
+      ]
+    },
+    {
+      "type": "flicker",
+      "name": "StreetLight_03_Lens",
+      "pivot": [
+        11.5,
+        7.705,
+        6.55
+      ]
+    }
+  ],
+  "objects": {
+    "Environment_Ground": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Road_Asphalt": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Driveway_West": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Driveway_East": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Sidewalk_01": {
+      "collide": true,
+      "category": "Road"
+    },
+    "Sidewalk_02": {
+      "collide": true,
+      "category": "Road"
+    },
+    "Sidewalk_03": {
+      "collide": true,
+      "category": "Road"
+    },
+    "Parking_Asphalt": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Forecourt_Concrete": {
+      "collide": false,
+      "category": "Road"
+    },
+    "GasStation_Foundation": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Pump_Island": {
+      "collide": true,
+      "category": "Road"
+    },
+    "Bollard_01": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Bollard_02": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Bollard_03": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Bollard_04": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Parking_WheelStop_01": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Parking_WheelStop_02": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Parking_WheelStop_03": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Parking_WheelStop_04": {
+      "collide": true,
+      "category": "Props"
+    },
+    "Road_Marking_CenterLine": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Road_Marking_EdgeLine_North": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Road_Marking_EdgeLine_South": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Road_Marking_ParkingLines": {
+      "collide": false,
+      "category": "Road"
+    },
+    "Decals_Cracks_Parking": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Decals_Cracks_Forecourt": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Decals_Cracks_Road": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Decals_OilStains": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_01": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_02": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_03": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_04": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_05": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_06": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "Puddle_07": {
+      "collide": false,
+      "category": "Environment"
+    },
+    "GasStation_Wall_Front": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Wall_Back": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Wall_Left": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Wall_Right": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Wall_Interior_Divider": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Plinth": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Window_Front_Frame": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Window_Front_Glass": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Door_Front_Frame": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_GarageDoor_Frame": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Door_Front": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "Garage_Door": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Roof": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Roof_ACUnit": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Roof_Pipes": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Vent_Housing": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_VentFan_Blades": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Entrance_Step": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Downpipe_01": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Downpipe_02": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_MeterBox": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_WallLamp": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Window_Boards": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Window_Right_Frame": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Back_Door": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Back_Vent_01": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "GasStation_Back_Vent_02": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Interior_Floor_Store": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Interior_Ceiling": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Interior_LightFixture_01": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Interior_LightFixture_02": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Interior_LightFixture_03": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Store_Counter": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "Store_CashRegister": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Store_Shelf_Back": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "Store_Shelf_Back_Products": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Store_Shelf_Gondola_01": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "Store_Shelf_Gondola_01_Products": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Store_Shelf_Gondola_02": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "Store_Shelf_Gondola_02_Products": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Store_Fridge": {
+      "collide": true,
+      "category": "GasStation_Building"
+    },
+    "Store_Products_Floor": {
+      "collide": false,
+      "category": "GasStation_Building"
+    },
+    "Sign_Poster_Beer": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Sign_Poster_Lotto": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Sign_Poster_Coffee": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Sign_Closed_Door": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Sign_StoreFront": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Neon_Sign_Closed": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "GasStation_Roof_Canopy": {
+      "collide": true,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Canopy_Soffit": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Canopy_Fascia": {
+      "collide": true,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Pillar_01": {
+      "collide": true,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Pillar_02": {
+      "collide": true,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Pillar_03": {
+      "collide": true,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Pillar_04": {
+      "collide": true,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Canopy_Downpipe_01": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "GasStation_Canopy_Downpipe_02": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_01": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_02": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_03": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_04": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_05": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_06": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_07": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Canopy_LightFixture_08": {
+      "collide": false,
+      "category": "GasStation_Canopy"
+    },
+    "Neon_Sign_Gas": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Neon_Sign_Gas_Frame": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Neon_Sign_Gas_Support": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "Sign_Warning_Pillar": {
+      "collide": false,
+      "category": "Signs"
+    },
+    "FuelPump_01_Base": {
+      "collide": true,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01": {
+      "collide": true,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Header": {
+      "collide": true,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Display_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Buttons_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Holster_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Nozzle_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Hose_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Display_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Buttons_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Holster_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Nozzle_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_01_Hose_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Base": {
+      "collide": true,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02": {
+      "collide": true,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Header": {
+      "collide": true,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Display_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Buttons_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Holster_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Nozzle_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Hose_F": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Display_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Buttons_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Holster_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Nozzle_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "FuelPump_02_Hose_B": {
+      "collide": false,
+      "category": "FuelPumps"
+    },
+    "Car_Body": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Roof": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Glass_Fixed": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Door_Left": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Door_Right": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Interior": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Bumper_Front": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Bumper_Rear": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Grille": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Exhaust": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Headlight_L": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Taillight_L": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Mirror_L": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Headlight_R": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Taillight_R": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Mirror_R": {
+      "collide": false,
+      "category": "Car"
+    },
+    "Car_Wheel_FL": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Wheel_FR": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Wheel_RL": {
+      "collide": true,
+      "category": "Car"
+    },
+    "Car_Wheel_RR": {
+      "collide": true,
+      "category": "Car"
+    },
+    "StreetLight_01_Pole": {
+      "collide": true,
+      "category": "StreetLights"
+    },
+    "StreetLight_01_Arm": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_01_Head": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_01_Lens": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_02_Pole": {
+      "collide": true,
+      "category": "StreetLights"
+    },
+    "StreetLight_02_Arm": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_02_Head": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_02_Lens": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_03_Pole": {
+      "collide": true,
+      "category": "StreetLights"
+    },
+    "StreetLight_03_Arm": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_03_Head": {
+      "collide": false,
+      "category": "StreetLights"
+    },
+    "StreetLight_03_Lens": {
+      "collide": false,
+      "category": "StreetLights"
+    }
+  },
+  "materials": {
+    "grass": {
+      "texture_set": "grass",
+      "tile_metres": 6.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/grass_BaseColor.png",
+        "Normal": "Textures/Other/grass_Normal.png",
+        "AO": "Textures/Other/grass_AO.png"
+      }
+    },
+    "asphalt": {
+      "texture_set": "asphalt",
+      "tile_metres": 4.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Asphalt/asphalt_BaseColor.png",
+        "Roughness": "Textures/Asphalt/asphalt_Roughness.png",
+        "Normal": "Textures/Asphalt/asphalt_Normal.png",
+        "AO": "Textures/Asphalt/asphalt_AO.png"
+      }
+    },
+    "concrete": {
+      "texture_set": "concrete",
+      "tile_metres": 3.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Concrete/concrete_BaseColor.png",
+        "Roughness": "Textures/Concrete/concrete_Roughness.png",
+        "Normal": "Textures/Concrete/concrete_Normal.png",
+        "AO": "Textures/Concrete/concrete_AO.png"
+      }
+    },
+    "plastic_yellow": {
+      "texture_set": "plastic_yellow",
+      "tile_metres": 1.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/plastic_yellow_BaseColor.png",
+        "Roughness": "Textures/Other/plastic_yellow_Roughness.png",
+        "Normal": "Textures/Other/plastic_yellow_Normal.png",
+        "AO": "Textures/Other/plastic_yellow_AO.png"
+      }
+    },
+    "black_plastic": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.018,
+          0.018,
+          0.02
+        ],
+        "roughness": 0.5,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "road_yellow": {
+      "texture_set": "road_line_yellow",
+      "tile_metres": 1.0,
+      "alpha": true,
+      "channels": {
+        "BaseColor": "Textures/Asphalt/road_line_yellow_BaseColor.png",
+        "Roughness": "Textures/Asphalt/road_line_yellow_Roughness.png"
+      }
+    },
+    "road_white": {
+      "texture_set": "road_line_white",
+      "tile_metres": 1.0,
+      "alpha": true,
+      "channels": {
+        "BaseColor": "Textures/Asphalt/road_line_white_BaseColor.png",
+        "Roughness": "Textures/Asphalt/road_line_white_Roughness.png"
+      }
+    },
+    "crack": {
+      "texture_set": "crack_decal",
+      "tile_metres": 1.0,
+      "alpha": true,
+      "channels": {
+        "BaseColor": "Textures/Asphalt/crack_decal_BaseColor.png",
+        "Normal": "Textures/Asphalt/crack_decal_Normal.png",
+        "AO": "Textures/Asphalt/crack_decal_AO.png"
+      }
+    },
+    "oil": {
+      "texture_set": "oil_stain",
+      "tile_metres": 1.0,
+      "alpha": true,
+      "channels": {
+        "BaseColor": "Textures/Asphalt/oil_stain_BaseColor.png",
+        "Roughness": "Textures/Asphalt/oil_stain_Roughness.png"
+      }
+    },
+    "puddle": {
+      "texture_set": "puddle",
+      "tile_metres": 1.0,
+      "alpha": true,
+      "channels": {
+        "BaseColor": "Textures/Asphalt/puddle_BaseColor.png",
+        "Roughness": "Textures/Asphalt/puddle_Roughness.png"
+      }
+    },
+    "wall_dirty": {
+      "texture_set": "wall_dirty",
+      "tile_metres": 3.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Concrete/wall_dirty_BaseColor.png",
+        "Roughness": "Textures/Concrete/wall_dirty_Roughness.png",
+        "Normal": "Textures/Concrete/wall_dirty_Normal.png",
+        "AO": "Textures/Concrete/wall_dirty_AO.png"
+      }
+    },
+    "painted_grey": {
+      "texture_set": "painted_metal_grey",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Metal/painted_metal_grey_BaseColor.png",
+        "Roughness": "Textures/Metal/painted_metal_grey_Roughness.png",
+        "Metallic": "Textures/Metal/painted_metal_grey_Metallic.png",
+        "Normal": "Textures/Metal/painted_metal_grey_Normal.png",
+        "AO": "Textures/Metal/painted_metal_grey_AO.png"
+      }
+    },
+    "glass": {
+      "texture_set": "glass",
+      "tile_metres": 2.0,
+      "alpha": true,
+      "channels": {
+        "BaseColor": "Textures/Glass/glass_BaseColor.png",
+        "Roughness": "Textures/Glass/glass_Roughness.png",
+        "Normal": "Textures/Glass/glass_Normal.png",
+        "AO": "Textures/Glass/glass_AO.png"
+      }
+    },
+    "painted_blue": {
+      "texture_set": "painted_metal_blue",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Metal/painted_metal_blue_BaseColor.png",
+        "Roughness": "Textures/Metal/painted_metal_blue_Roughness.png",
+        "Metallic": "Textures/Metal/painted_metal_blue_Metallic.png",
+        "Normal": "Textures/Metal/painted_metal_blue_Normal.png",
+        "AO": "Textures/Metal/painted_metal_blue_AO.png"
+      }
+    },
+    "chrome": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.72,
+          0.72,
+          0.75
+        ],
+        "roughness": 0.18,
+        "metallic": 1.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "rust_metal": {
+      "texture_set": "rust_metal",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Metal/rust_metal_BaseColor.png",
+        "Roughness": "Textures/Metal/rust_metal_Roughness.png",
+        "Metallic": "Textures/Metal/rust_metal_Metallic.png",
+        "Normal": "Textures/Metal/rust_metal_Normal.png",
+        "AO": "Textures/Metal/rust_metal_AO.png"
+      }
+    },
+    "steel_dark": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.12,
+          0.12,
+          0.13
+        ],
+        "roughness": 0.45,
+        "metallic": 0.9,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "lamp_warm": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          1.0,
+          0.75,
+          0.4
+        ],
+        "roughness": 0.2,
+        "metallic": 0.0,
+        "emission": [
+          1.0,
+          0.72,
+          0.35
+        ],
+        "opacity": 1.0
+      }
+    },
+    "wood": {
+      "texture_set": "wood",
+      "tile_metres": 1.6,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Wood/wood_BaseColor.png",
+        "Roughness": "Textures/Wood/wood_Roughness.png",
+        "Normal": "Textures/Wood/wood_Normal.png",
+        "AO": "Textures/Wood/wood_AO.png"
+      }
+    },
+    "tile_floor": {
+      "texture_set": "tile_floor",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Concrete/tile_floor_BaseColor.png",
+        "Roughness": "Textures/Concrete/tile_floor_Roughness.png",
+        "Normal": "Textures/Concrete/tile_floor_Normal.png",
+        "AO": "Textures/Concrete/tile_floor_AO.png"
+      }
+    },
+    "plastic_grey": {
+      "texture_set": "plastic_grey",
+      "tile_metres": 1.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/plastic_grey_BaseColor.png",
+        "Roughness": "Textures/Other/plastic_grey_Roughness.png",
+        "Normal": "Textures/Other/plastic_grey_Normal.png",
+        "AO": "Textures/Other/plastic_grey_AO.png"
+      }
+    },
+    "lamp_cool": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.75,
+          0.85,
+          1.0
+        ],
+        "roughness": 0.2,
+        "metallic": 0.0,
+        "emission": [
+          0.75,
+          0.88,
+          1.0
+        ],
+        "opacity": 1.0
+      }
+    },
+    "pump_display": {
+      "texture_set": "pump_display",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/pump_display_BaseColor.png",
+        "Roughness": "Textures/Other/pump_display_Roughness.png"
+      }
+    },
+    "prod_red": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.55,
+          0.06,
+          0.05
+        ],
+        "roughness": 0.6,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "prod_blue": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.08,
+          0.15,
+          0.45
+        ],
+        "roughness": 0.6,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "cardboard": {
+      "texture_set": "cardboard",
+      "tile_metres": 0.6,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Wood/cardboard_BaseColor.png",
+        "Normal": "Textures/Wood/cardboard_Normal.png",
+        "AO": "Textures/Wood/cardboard_AO.png"
+      }
+    },
+    "prod_green": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.1,
+          0.35,
+          0.12
+        ],
+        "roughness": 0.6,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "prod_yellow": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.65,
+          0.5,
+          0.08
+        ],
+        "roughness": 0.6,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "painted_white": {
+      "texture_set": "painted_metal_white",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Metal/painted_metal_white_BaseColor.png",
+        "Roughness": "Textures/Metal/painted_metal_white_Roughness.png",
+        "Metallic": "Textures/Metal/painted_metal_white_Metallic.png",
+        "Normal": "Textures/Metal/painted_metal_white_Normal.png",
+        "AO": "Textures/Metal/painted_metal_white_AO.png"
+      }
+    },
+    "poster_beer": {
+      "texture_set": "poster_beer",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/poster_beer_BaseColor.png",
+        "Roughness": "Textures/Other/poster_beer_Roughness.png"
+      }
+    },
+    "poster_lotto": {
+      "texture_set": "poster_lotto",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/poster_lotto_BaseColor.png",
+        "Roughness": "Textures/Other/poster_lotto_Roughness.png"
+      }
+    },
+    "poster_coffee": {
+      "texture_set": "poster_coffee",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/poster_coffee_BaseColor.png",
+        "Roughness": "Textures/Other/poster_coffee_Roughness.png"
+      }
+    },
+    "sign_closed": {
+      "texture_set": "sign_closed",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/sign_closed_BaseColor.png",
+        "Roughness": "Textures/Other/sign_closed_Roughness.png"
+      }
+    },
+    "sign_store": {
+      "texture_set": "sign_store",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/sign_store_BaseColor.png",
+        "Roughness": "Textures/Other/sign_store_Roughness.png"
+      }
+    },
+    "neon_closed": {
+      "texture_set": "sign_neon_closed",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/sign_neon_closed_BaseColor.png",
+        "Roughness": "Textures/Other/sign_neon_closed_Roughness.png",
+        "Emission": "Textures/Other/sign_neon_closed_Emission.png"
+      }
+    },
+    "fascia": {
+      "texture_set": "fascia_stripes",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/fascia_stripes_BaseColor.png",
+        "Roughness": "Textures/Other/fascia_stripes_Roughness.png"
+      }
+    },
+    "painted_red": {
+      "texture_set": "painted_metal_red",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Metal/painted_metal_red_BaseColor.png",
+        "Roughness": "Textures/Metal/painted_metal_red_Roughness.png",
+        "Metallic": "Textures/Metal/painted_metal_red_Metallic.png",
+        "Normal": "Textures/Metal/painted_metal_red_Normal.png",
+        "AO": "Textures/Metal/painted_metal_red_AO.png"
+      }
+    },
+    "neon_gas": {
+      "texture_set": "sign_neon_gas",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/sign_neon_gas_BaseColor.png",
+        "Roughness": "Textures/Other/sign_neon_gas_Roughness.png",
+        "Emission": "Textures/Other/sign_neon_gas_Emission.png"
+      }
+    },
+    "neon_cyan": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.2,
+          0.9,
+          1.0
+        ],
+        "roughness": 0.2,
+        "metallic": 0.0,
+        "emission": [
+          0.2,
+          0.9,
+          1.0
+        ],
+        "opacity": 1.0
+      }
+    },
+    "sign_warning": {
+      "texture_set": "sign_warning",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/sign_warning_BaseColor.png",
+        "Roughness": "Textures/Other/sign_warning_Roughness.png"
+      }
+    },
+    "pump_label": {
+      "texture_set": "pump_label",
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/pump_label_BaseColor.png",
+        "Roughness": "Textures/Other/pump_label_Roughness.png"
+      }
+    },
+    "rubber": {
+      "texture_set": "rubber",
+      "tile_metres": 1.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/rubber_BaseColor.png",
+        "Roughness": "Textures/Other/rubber_Roughness.png",
+        "Normal": "Textures/Other/rubber_Normal.png",
+        "AO": "Textures/Other/rubber_AO.png"
+      }
+    },
+    "car_paint": {
+      "texture_set": "car_paint",
+      "tile_metres": 2.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Metal/car_paint_BaseColor.png",
+        "Roughness": "Textures/Metal/car_paint_Roughness.png",
+        "Metallic": "Textures/Metal/car_paint_Metallic.png",
+        "Normal": "Textures/Metal/car_paint_Normal.png",
+        "AO": "Textures/Metal/car_paint_AO.png"
+      }
+    },
+    "seat_fabric": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": false,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.14,
+          0.11,
+          0.09
+        ],
+        "roughness": 0.95,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 1.0
+      }
+    },
+    "headlight": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": true,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.75,
+          0.82,
+          0.88
+        ],
+        "roughness": 0.05,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 0.55
+      }
+    },
+    "taillight": {
+      "texture_set": null,
+      "tile_metres": null,
+      "alpha": true,
+      "channels": {},
+      "value": {
+        "base_color": [
+          0.45,
+          0.02,
+          0.02
+        ],
+        "roughness": 0.1,
+        "metallic": 0.0,
+        "emission": null,
+        "opacity": 0.75
+      }
+    },
+    "tire_tread": {
+      "texture_set": "tire_tread",
+      "tile_metres": 1.0,
+      "alpha": false,
+      "channels": {
+        "BaseColor": "Textures/Other/tire_tread_BaseColor.png",
+        "Normal": "Textures/Other/tire_tread_Normal.png",
+        "AO": "Textures/Other/tire_tread_AO.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+# Blender 5.2.3 LTS MTL File: 'GasStation.blend'
+# www.blender.org
+
+newmtl chrome
+Ns 672.400024
+Ka 1.000000 1.000000 1.000000
+Kd 0.720000 0.720000 0.750000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+
+newmtl glass
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd D:/Facultate/GP/GasStationProject/Textures/Glass/glass_BaseColor.png
+map_Ns D:/Facultate/GP/GasStationProject/Textures/Glass/glass_Roughness.png
+map_d D:/Facultate/GP/GasStationProject/Textures/Glass/glass_BaseColor.png
+map_Bump -bm 1.000000 D:/Facultate/GP/GasStationProject/Textures/Glass/glass_Normal.png
+
+newmtl painted_blue
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd D:/Facultate/GP/GasStationProject/Textures/Metal/painted_metal_blue_BaseColor.png
+map_Ns D:/Facultate/GP/GasStationProject/Textures/Metal/painted_metal_blue_Roughness.png
+map_refl D:/Facultate/GP/GasStationProject/Textures/Metal/painted_metal_blue_Metallic.png
+map_Bump -bm 1.000000 D:/Facultate/GP/GasStationProject/Textures/Metal/painted_metal_blue_Normal.png

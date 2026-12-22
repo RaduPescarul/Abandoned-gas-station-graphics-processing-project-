@@ -1,0 +1,15 @@
+.vs/
+/x64/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.ilk
+*.ipch
+*.tlog
+*.log
+*.idb
+*.pch
+*.VC.db
+*.VC.VC.opendb
+*.user
+*.suo
